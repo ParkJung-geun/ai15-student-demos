@@ -23,9 +23,24 @@ def read_api_key():
     key = os.getenv("ANTHROPIC_API_KEY", "").strip()
     if not key:
         key = (dotenv_values(ENV_FILE).get("ANTHROPIC_API_KEY") or "").strip()
+    # 배포 화면에 "ANTHROPIC_API_KEY=키"나 따옴표째 붙여 넣은 경우에도 키만 남겨요.
+    key = key.removeprefix("ANTHROPIC_API_KEY=").strip().strip("\"'").strip()
     if not key:
         raise ChatError("Claude API 키가 없어요. 실행 환경이나 실습 폴더의 .env에 ANTHROPIC_API_KEY를 설정해 주세요.")
+    _log_key_shape(key)
     return key
+
+
+_logged_shape = False
+
+
+def _log_key_shape(key):
+    # 키 값은 남기지 않고 형태(종류·길이)만 서버 로그에 한 번 남겨요. 배포 문제를 찾을 때 써요.
+    global _logged_shape
+    if not _logged_shape:
+        kind = key[:10] if key.startswith("sk-ant-") else "not-sk-ant"
+        print(f"[api-key-shape] kind={kind} length={len(key)} has_space={any(c.isspace() for c in key)}", flush=True)
+        _logged_shape = True
 
 
 def get_reply(question, history=()):
