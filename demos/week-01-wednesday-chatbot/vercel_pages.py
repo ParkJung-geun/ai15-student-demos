@@ -6,7 +6,8 @@ from examples.sdk_chat import ChatError, read_api_key
 
 
 page = st.navigation([
-    st.Page("app.py", title="가상환경 챗봇", default=True),
+    st.Page("examples/demo/streamlit_app.py", title="LLM 두 방식 비교", url_path="compare", default=True),
+    st.Page("app.py", title="가상환경 챗봇", url_path="chatbot"),
     st.Page("app2.py", title="오늘 뭐 먹지?", url_path="food"),
 ])
 
