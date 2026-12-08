@@ -1,6 +1,6 @@
 # AI 심화캠프 15기 실습 코드
 
-수요일 가상환경 챗봇과 토요일 다중 LLM 챗봇을 실습합니다.
+주차별 실습 코드와 실행 방법을 모았습니다.
 
 ```bash
 git clone https://github.com/DevYeop/ai15-student-demos.git
@@ -15,3 +15,9 @@ VS Code의 **파일 → 폴더 열기**에서 내려받은 `ai15-student-demos`�
 ## 토요일 다중 LLM 챗봇
 
 VS Code에서 `demos/week-01-saturday-chatbot` 폴더를 여세요. 설치와 실행 방법은 [토요일 실습 README](demos/week-01-saturday-chatbot/README.md)에 있습니다. 설치가 막히면 Claude Code에서 `/setup-chatbot-env`를 실행하세요. 저장소 루트와 토요일 실습 폴더 어느 쪽에서 열어도 됩니다.
+
+## 월요일 RAG 첫 실습
+
+VS Code에서 `demos/week-02-monday-rag` 폴더를 여세요. NotebookLM에서 답의 인용을 확인한 뒤 FAQ 10개에서 원문을 찾아 Claude에 보내는 실습을 합니다. 03번 키워드 검색은 API 키 없이 실행할 수 있습니다. [월요일 실습 README](demos/week-02-monday-rag/README.md)
+
+설치가 막히면 저장소 루트나 실습 폴더의 Claude Code에서 `/setup-monday-rag-env`를 입력하세요.
