@@ -1,6 +1,6 @@
 # AI 모델 종류 정리
 
-> 2주차 화요일 [PDF RAG 수업](week-02-tuesday-pdf-rag.md)을 듣고 정리한 노트
+> 2주차 화요일 [PDF RAG 수업](week-02-tuesday-pdf-rag.md)을 듣고 정리한 노트  
 > AI 모델은 **입력과 출력이 무엇이냐**에 따라 종류가 나뉘어요.
 
 ---
