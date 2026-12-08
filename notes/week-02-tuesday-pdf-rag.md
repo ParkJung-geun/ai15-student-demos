@@ -4,6 +4,7 @@
 > 실습 질문: **"튀김하고 남은 식용유는 어디에 버려요?"**
 > 자료: 분리배출 기준표 PDF (`recycling.pdf`, 기후에너지환경부훈령 제18호 별표 1)
 > 코드: [`demos/week-02-tuesday-pdf-rag`](../demos/week-02-tuesday-pdf-rag)
+> 함께 보기: [AI 모델 종류 정리](ai-model-types.md) (임베딩·리랭커·LLM·멀티모달)
 
 ---
 
