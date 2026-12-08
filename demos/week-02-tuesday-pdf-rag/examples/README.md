@@ -47,4 +47,10 @@ Git Bash에서 `(.venv)`가 켜져 있으면 `python examples/01_chunk.py`로 �
 .\.venv\Scripts\python.exe -X utf8 -B examples/06_langgraph.py
 ```
 
+[07번](07_langgraph_sqlite.py)은 02에서 만든 SQLite DB의 청크를 03의 함수로 검색합니다. 거리 기준을 통과한 원문은 답변과 PDF 쪽을 출력하고, 특정 아파트의 수거함 위치는 보류합니다.
+
+```powershell
+.\.venv\Scripts\python.exe -X utf8 -B examples/07_langgraph_sqlite.py
+```
+
 [이전 심화 실습 11개와 실행 기록](https://github.com/DevYeop/ai15-student-demos/tree/54c7aa5/demos/week-02-tuesday-pdf-rag/examples)
